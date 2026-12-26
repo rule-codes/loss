@@ -1,5 +1,5 @@
 extension Loss {
-    @frozen public enum Quality {}
+    public enum Quality {}
 }
 
 extension Loss.Quality: Quantity.Kind {

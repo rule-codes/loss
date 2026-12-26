@@ -1,4 +1,4 @@
-@frozen public enum Loss {}
+public enum Loss {}
 
 extension Loss: Quantity.Kind {
     public static var dimension: Quantity.Dimension { Quantity.Dimension() }
